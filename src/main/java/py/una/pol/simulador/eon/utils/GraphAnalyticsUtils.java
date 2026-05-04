@@ -86,6 +86,7 @@ public class GraphAnalyticsUtils {
 
         // Eje Y secundario para graficar el porcentaje de bloqueo acumulado.
         NumberAxis axis2 = new NumberAxis("% Bloqueo");
+        axis2.setRange(0.0, 7.0);
         plot.setRangeAxis(1, axis2);
         plot.setDataset(1, dataset2);
         plot.mapDatasetToRangeAxis(1, 1);
