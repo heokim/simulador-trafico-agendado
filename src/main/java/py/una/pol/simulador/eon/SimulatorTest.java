@@ -38,6 +38,7 @@ public class SimulatorTest {
     // Configuraciones del Trafico Agendado
     public static int T_RANGE_MIN = 0;
     public static int T_RANGE_MAX = 0;
+    public static boolean K_PROGRESIVOS = true;
 
     public static String DESCRIPCION = "";
 
@@ -77,16 +78,16 @@ public class SimulatorTest {
         MIN_FUNCTION = MinFunction.XT;
         DESCRIPCION = "H2 dinamico 3 franjas de carga, mejores algoritomos";
 
-        for (int i = 0; i < 10; i++) {
-            DESCRIPCION = "H2 dinamico 3 franjas de carga, mejores algoritomos test nro: " + i;
-            simulacionErlangVariable();
-        }
+//        for (int i = 0; i < 10; i++) {
+//            DESCRIPCION = "H2 dinamico 3 franjas de carga, mejores algoritomos test nro: " + i;
+//            simulacionErlangVariable();
+//        }
 
         T_RANGE_MIN = 3;
         T_RANGE_MAX = 3;
 
         for (int i = 0; i < 10; i++) {
-            DESCRIPCION = "H2 dinamico 3 franjas de carga, mejores algoritomos y AGENDADO 3 test nro: " + i;
+            DESCRIPCION = "H2 dinamico 3 franjas de carga, mejores algoritomos y AGENDADO 3 y Ks progresiva test nro: " + i;
             simulacionErlangVariable();
         }
 
@@ -95,7 +96,7 @@ public class SimulatorTest {
         T_RANGE_MAX = 5;
 
         for (int i = 0; i < 10; i++) {
-            DESCRIPCION = "H2 dinamico 3 franjas de carga, mejores algoritomos y AGENDADO 5 test nro: " + i;
+            DESCRIPCION = "H2 dinamico 3 franjas de carga, mejores algoritomos y AGENDADO 5 y Ks progresiva test nro: " + i;
             simulacionErlangVariable();
         }
 
@@ -104,7 +105,7 @@ public class SimulatorTest {
         T_RANGE_MAX = 10;
 
         for (int i = 0; i < 10; i++) {
-            DESCRIPCION = "H2 dinamico 3 franjas de carga, mejores algoritomos y AGENDADO 10 test nro: " + i;
+            DESCRIPCION = "H2 dinamico 3 franjas de carga, mejores algoritomos y AGENDADO 10 y Ks progresiva test nro: " + i;
             simulacionErlangVariable();
         }
 

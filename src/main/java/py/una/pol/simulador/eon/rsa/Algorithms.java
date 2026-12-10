@@ -287,7 +287,11 @@ public class Algorithms {
      */
     public static EstablishedRoute ruteoCoreMultipleAgendadoFixed(Graph<Integer, Link> graph, Demand demand, Integer capacity, Integer cores, BigDecimal maxCrosstalk, Double crosstalkPerUnitLength, MinFunction minFunction, CoreSelectionStrategy coreSelectionStrategy) {
         KShortestSimplePaths<Integer, Link> kspFinder = new KShortestSimplePaths<>(graph);
-        List<GraphPath<Integer, Link>> kspPaths = kspFinder.getPaths(demand.getSource(), demand.getDestination(), 5);
+        int k = 5;
+        if (SimulatorTest.K_PROGRESIVOS) {
+            k = Math.min(demand.getCantPospuesto() + 1, 5);
+        }
+        List<GraphPath<Integer, Link>> kspPaths = kspFinder.getPaths(demand.getSource(), demand.getDestination(), k);
 
         ordenarKSPPorUso(kspPaths);
 
