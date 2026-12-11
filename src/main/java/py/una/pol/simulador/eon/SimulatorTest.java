@@ -51,7 +51,7 @@ public class SimulatorTest {
     private static String VALOR_H = "h2"; // h1, h2, h3
     private static double XT_Per_Unit_Length = XTPerUnitLenght.H2.getValue(); // H1, H2, H3
 
-    private static final int DEMANDS = 250000;
+    private static final int DEMANDS = 100000;
     private static final BigDecimal FS_WIDTH = new BigDecimal("12.5");
     private static final int FS_RANGE_MIN = 2;
     private static final int FS_RANGE_MAX = 8;
@@ -73,35 +73,70 @@ public class SimulatorTest {
         T_RANGE_MIN = 0;
         T_RANGE_MAX = 0;
 
+//         todos los casos para f1-a1, para todas la fibras y cargas
+//        String[] fibras = {"h1", "h2", "h3"};
+//        double[] xtValores = {
+//                XTPerUnitLenght.H1.getValue(),
+//                XTPerUnitLenght.H2.getValue(),
+//                XTPerUnitLenght.H3.getValue()
+//        };
+//        int[][] erlangsPorFibra = {
+//                {1000, 1400, 1800}, // h1
+//                {2450, 3400, 4200}, // h2
+//                {3250, 3550, 4600}  // h3
+//        };
+//
+//        for (int f = 0; f < fibras.length; f++) {
+//            VALOR_H = fibras[f];
+//            XT_Per_Unit_Length = xtValores[f];
+//
+//            for (int erlang : erlangsPorFibra[f]) {
+//                ERLANG = erlang;
+//                for (int i = 0; i < 10; i++) {
+//                    DESCRIPCION = "algorimo base f1-a1, sumulacion " + i + ", fibra " + VALOR_H + " erlang " + ERLANG;
+//                    simular();
+//                }
+//            }
+//        }
+
 //      Basico
 //        ERLANG = 1400;
 //        for (int i = 0; i < 10; i++) {
 //            simular();
 //        }
 
-        DESCRIPCION = "Dinamico, erlang bajo, medio y alto";
-        VALOR_H = "h1"; // h1, h2, h3
-        XT_Per_Unit_Length = XTPerUnitLenght.H1.getValue(); // H1, H2, H3
-        ERLANG_BAJO = 1000;
-        ERLANG_MEDIO = 1400;
-        ERLANG_ALTO = 1800;
-        simulacionErlangVariable();
+//        basico v2
+//        VALOR_H = "h3";
+//        XT_Per_Unit_Length = XTPerUnitLenght.H3.getValue();
+//        ERLANG = 2500;
+//        for (int i = 0; i < 10; i++) {
+//            DESCRIPCION = "xxx algorimo base f1-a1, sumulacion " + i + ", fibra " + VALOR_H + " erlang " + ERLANG;
+//            simular();
+//        }
 
-        DESCRIPCION = "Dinamico, erlang bajo, medio y alto";
-        VALOR_H = "h2"; // h1, h2, h3
-        XT_Per_Unit_Length = XTPerUnitLenght.H2.getValue(); // H1, H2, H3
-        ERLANG_BAJO = 2450;
-        ERLANG_MEDIO = 3400;
-        ERLANG_ALTO = 4200;
-        simulacionErlangVariable();
-
-        DESCRIPCION = "Dinamico, erlang bajo, medio y alto";
-        VALOR_H = "h3"; // h1, h2, h3
-        XT_Per_Unit_Length = XTPerUnitLenght.H3.getValue(); // H1, H2, H3
-        ERLANG_BAJO = 3250;
-        ERLANG_MEDIO = 3550;
-        ERLANG_ALTO = 4600;
-        simulacionErlangVariable();
+//        DESCRIPCION = "Dinamico, erlang bajo, medio y alto";
+//        VALOR_H = "h1"; // h1, h2, h3
+//        XT_Per_Unit_Length = XTPerUnitLenght.H1.getValue(); // H1, H2, H3
+//        ERLANG_BAJO = 1000;
+//        ERLANG_MEDIO = 1400;
+//        ERLANG_ALTO = 1800;
+//        simulacionErlangVariable();
+//
+//        DESCRIPCION = "Dinamico, erlang bajo, medio y alto";
+//        VALOR_H = "h2"; // h1, h2, h3
+//        XT_Per_Unit_Length = XTPerUnitLenght.H2.getValue(); // H1, H2, H3
+//        ERLANG_BAJO = 2450;
+//        ERLANG_MEDIO = 3400;
+//        ERLANG_ALTO = 4200;
+//        simulacionErlangVariable();
+//
+//        DESCRIPCION = "Dinamico, erlang bajo, medio y alto";
+//        VALOR_H = "h3"; // h1, h2, h3
+//        XT_Per_Unit_Length = XTPerUnitLenght.H3.getValue(); // H1, H2, H3
+//        ERLANG_BAJO = 3250;
+//        ERLANG_MEDIO = 3550;
+//        ERLANG_ALTO = 4600;
+//        simulacionErlangVariable();
 
         generarSonidoNotificacion(2);
     }
